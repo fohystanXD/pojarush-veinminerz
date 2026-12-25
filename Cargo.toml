@@ -1,0 +1,13 @@
+[package]
+name = "pojarush_veinminer"
+version = "1.1.0"
+edition = "2024"
+license-file = "LICENSE.txt"
+publish = false
+description = "PR Vein Miner: breaking a log with an axe or an ore with a pickaxe breaks the whole tree or vein."
+
+[dependencies]
+horizon-mod-api = { path = "../../crates/horizon-mod-api" }
+pojarush-lib = { path = "../pojarush-lib" }
+
+[workspace]

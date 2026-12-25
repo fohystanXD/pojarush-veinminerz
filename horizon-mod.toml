@@ -1,0 +1,11 @@
+id = "pojarush_veinminer"
+name = "PR Vein Miner"
+version = "1.1.0"
+description = "Break a log with an axe and the whole tree comes down, however tall; break an ore with a pickaxe and the whole vein goes with it (up to 63 more blocks). Normal drops, and the tool wears as by hand. /veinminer turns it off or on for you."
+authors = ["Wanders_Test3"]
+license = "Mod Test3 License V1.0"
+homepage = "https://github.com/WandersTest3/Pojarush_Test3"
+issues = "https://github.com/WandersTest3/Pojarush_Test3/issues"
+api = "0.2"
+side = "server"
+capabilities = ["registries"]
